@@ -1,5 +1,5 @@
 {
-  "version": "0.39.0-alpha",
-  "url": "https://github.com/daidokoro-cave/dai-releases/releases/download/v0.39.0-alpha/cs_companion-0.39.0-alpha-signed.rbz",
-  "notes": "Beta inicial: cabinet engine parametrico, joints/gola, drawers Antaro, materials/PVC, edge banding, DXF para CNC, Shop Labels con QR, i18n es/en, licencias."
+    "version":  "0.40.1-alpha",
+    "url":  "https://github.com/daidokoro-cave/dai-releases/releases/download/v0.40.1-alpha/cs_companion-0.40.1-alpha-signed.rbz",
+    "notes":  "Sistema de licencias (activacion online, 2 PCs, trial 7 dias), updates automaticos, i18n es/en."
 }
